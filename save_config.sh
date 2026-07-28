@@ -1,14 +1,13 @@
 #!/usr/bin/env bash
 
 # Définition du dossier de destination principal
-DEST_DIR="$HOME/config_repo"
+DEST_DIR="/home/msimao/config_nixOS"
 
 # Définition des dossiers sources et de leurs noms d'association
-# Format : "chemin/vers/source:nom_du_dossier_dans_le_repo"
 declare -A CONFIG_MAP=(
     ["/etc/nixos"]="nixos"
-    ["$HOME/.config/kitty"]="kitty"
-    ["$HOME/.config/niri"]="niri"
+    ["/home/msimao/.config/kitty"]="kitty"
+    ["/home/msimao/.config/niri"]="niri"
 )
 
 echo "Début de la synchronisation des configurations..."
@@ -27,21 +26,31 @@ for src in "${!CONFIG_MAP[@]}"; do
     # Créer le dossier de destination s'il n'existe pas
     mkdir -p "$dest_path"
 
-    # Vérifier si rsync est installé (recommandé pour les backups de config)
+    # Vérifier si rsync est installé
     if command -v rsync &> /dev/null; then
-        # -a : archive (garde les permissions, dates, etc.)
-        # -v : verbeux (affiche les fichiers copiés)
-        # --delete : supprime les fichiers dans la dest qui n'existent plus dans la source
         echo "📁 Synchronisation de '$src' vers '$dest_path' (avec rsync)..."
-        rsync -av --delete "$src/" "$dest_path/"
+        
+        # --exclude='.git' : ignore le dossier .git
+        # --exclude='.gitignore' : ignore le fichier .gitignore
+        if [ "$src" = "/etc/nixos" ]; then
+            # Cas spécial pour /etc/nixos qui nécessite les droits root
+            sudo rsync -av --delete --exclude='.git' --exclude='.gitignore' "$src/" "$dest_path/"
+        else
+            rsync -av --delete --exclude='.git' --exclude='.gitignore' "$src/" "$dest_path/"
+        fi
+
     else
-        # Sinon, fallback avec cp
-        # -r : récursif
-        # -u : ne copie que si la source est plus récente
+        # Sinon, fallback avec cp et l'option d'exclusion de rsync n'existe pas,
+        # on utilise donc un find + grep pour exclure .git
         echo "📁 Copie de '$src' vers '$dest_path' (avec cp)..."
-        cp -ru "$src/." "$dest_path/"
+        
+        if [ "$src" = "/etc/nixos" ]; then
+            sudo bash -c "cd '$src' && find . -not -path './.git*' -exec cp -ru --parents {} '$dest_path/' \;"
+        else
+            cd "$src" && find . -not -path './.git*' -exec cp -ru --parents {} "$dest_path/" \;
+        fi
     fi
 
 done
 
-echo "✅ Terminé ! Tous les fichiers ont été copiés dans $DEST_DIR"
+echo "✅ Terminé ! Tous les fichiers (sauf .git) ont été copiés dans $DEST_DIR"
