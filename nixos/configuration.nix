@@ -76,6 +76,9 @@
     options = "grp:win_space_toggle";
   };
 
+  # pour batterie
+  services.upower.enable = true;
+
   # Enable CUPS to print documents.
   services.printing.enable = true;
 
@@ -113,6 +116,7 @@
       swaylock
       fuzzel
       fastfetch
+      smartmontools
     #  thunderbird
     ];
   };
