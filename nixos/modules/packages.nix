@@ -1,0 +1,29 @@
+{ pkgs, config, ... }:
+
+{
+  # Paquets pour l'utilisateur
+  users.users.msimao.packages = with pkgs; [
+    kdePackages.kate
+    git
+    vscodium
+    localsend
+    kitty
+    btop
+    swaylock
+    fuzzel
+    fastfetch
+    smartmontools
+  ];
+
+  # Paquets pour tout le système
+  environment.systemPackages = with pkgs; [
+    # vim
+    # wget
+  ];
+
+  # Autoriser les paquets non libres (ex: NVIDIA, Discord, etc.)
+  nixpkgs.config.allowUnfree = true;
+
+  # Firefox (généralement system-wide)
+  programs.firefox.enable = true;
+}
