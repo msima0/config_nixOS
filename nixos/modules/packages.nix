@@ -13,6 +13,8 @@
     fuzzel
     fastfetch
     smartmontools
+    yazi
+    nautilus
   ];
 
   # Paquets pour tout le système
