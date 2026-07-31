@@ -15,6 +15,7 @@
     smartmontools
     yazi
     nautilus
+    udisks2
   ];
 
   # Paquets pour tout le système

@@ -26,4 +26,7 @@
     enable = true;
     # notifications.mail.enable = true; # Décommente si tu as configuré un serveur mail
   };
+
+  services.udisks2.enable = true;
+  services.gvfs.enable = true;
 }
