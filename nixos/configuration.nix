@@ -40,6 +40,5 @@
     extraGroups = [ "networkmanager" "wheel"];
   };
 
-  # Version du système (Ne pas changer)
   system.stateVersion = "26.05"; 
 }
