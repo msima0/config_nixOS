@@ -31,14 +31,13 @@
   };
 
   virtualisation.virtualbox.host.enable = true;
-  users.extraGroups.vboxusers.members = [ "user-with-access-to-virtualbox" ];
+  users.extraGroups.vboxusers.members = [ "msimao" ];
 
   # Utilisateur
   users.users."msimao" = {
     isNormalUser = true;
     description = "msimao";
-    extraGroups = [ "networkmanager" "wheel" ];
-    # Les packages sont désormais gérés dans modules/packages.nix !
+    extraGroups = [ "networkmanager" "wheel"];
   };
 
   # Version du système (Ne pas changer)
