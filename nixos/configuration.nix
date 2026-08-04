@@ -30,6 +30,9 @@
     LC_TIME = "fr_FR.UTF-8";
   };
 
+  virtualisation.virtualbox.host.enable = true;
+  users.extraGroups.vboxusers.members = [ "user-with-access-to-virtualbox" ];
+
   # Utilisateur
   users.users."msimao" = {
     isNormalUser = true;
