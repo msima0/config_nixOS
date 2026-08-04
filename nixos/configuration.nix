@@ -7,6 +7,7 @@
     ./modules/desktop.nix
     ./modules/services.nix
     ./modules/packages.nix
+    ./modules/env.nix
   ];
 
   # --- REGLAGES SYSTEME DE BASE ---
