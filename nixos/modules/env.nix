@@ -1,6 +1,13 @@
 { config, pkgs, ... }:
 
 {
+  # --- VARIABLES D'ENVIRONNEMENT GLOBAL ---
+  environment.sessionVariables = {
+    WAYLAND_DISPLAY = "wayland-1";
+    XDG_SESSION_TYPE = "wayland";
+    QT_QPA_PLATFORM = "wayland"; 
+  };
+
   programs = {
     bash = {
       shellAliases = {

@@ -8,6 +8,7 @@
     ./modules/services.nix
     ./modules/packages.nix
     ./modules/env.nix
+    ./modules/virtualbox-patch.nix
   ];
 
   # --- REGLAGES SYSTEME DE BASE ---
@@ -32,6 +33,9 @@
 
   virtualisation.virtualbox.host.enable = true;
   users.extraGroups.vboxusers.members = [ "msimao" ];
+
+  nixpkgs.config.allowUnfree = true;
+  virtualisation.virtualbox.host.enableExtensionPack = true;
 
   # Utilisateur
   users.users."msimao" = {
