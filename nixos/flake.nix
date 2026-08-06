@@ -32,7 +32,7 @@
       system = "x86_64-linux";
       
       # On passe tes inputs (comme zen-browser) à ton configuration.nix
-      specialArgs = { inherit inputs zen-browser; }; 
+      specialArgs = { inherit inputs; }; 
       
       modules = [
         ./configuration.nix 
