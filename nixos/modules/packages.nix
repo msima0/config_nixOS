@@ -16,6 +16,7 @@
     yazi
     nautilus
     udisks2
+    libreoffice
   ];
 
   # Paquets pour tout le système
