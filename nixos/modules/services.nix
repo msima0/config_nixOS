@@ -15,6 +15,8 @@
     pulse.enable = true;
   };
 
+  services.blueman.enable = true;
+
   # Batterie
   services.upower.enable = true;
 

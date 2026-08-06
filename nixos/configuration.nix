@@ -34,7 +34,7 @@
   users.users."msimao" = {
     isNormalUser = true;
     description = "msimao";
-    extraGroups = [ "networkmanager" "wheel"];
+    extraGroups = [ "networkmanager" "wheel" "bluetooth"];
   };
 
   system.stateVersion = "26.05"; 
