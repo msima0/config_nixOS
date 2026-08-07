@@ -17,6 +17,7 @@
     nautilus
     udisks2
     libreoffice
+    blanket
   ];
 
   # Paquets pour tout le système
