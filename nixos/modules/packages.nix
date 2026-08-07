@@ -18,6 +18,7 @@
     udisks2
     libreoffice
     blanket
+    gimp
   ];
 
   # Paquets pour tout le système
