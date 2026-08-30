@@ -2,7 +2,7 @@
 
 {
   # Paquets pour l'utilisateur
-  users.users.msimao.packages = with pkgs; [
+  users.users.pwn.packages = with pkgs; [
     kdePackages.kate
     git
     vscodium

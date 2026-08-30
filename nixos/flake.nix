@@ -40,6 +40,7 @@
           sharedModules = [
             noctalia.homeModules.default
             ./shared/noctalia.nix
+            ./shared/niri.nix
           ];
       };
     }
