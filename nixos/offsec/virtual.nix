@@ -9,7 +9,8 @@
 
       qemu.options = [
         "-vga none"
-        "-device virtio-vga"
+        "-device virtio-vga-gl"
+        "-display gtk,gl=on"
       ];
       diskImage = "/home/msimao/vms/offsec.qcow2";
 
@@ -17,6 +18,7 @@
         { from = "host"; host.port = 2222; guest.port = 22; }
       ];
     };
+
     services.openssh = {
       enable = true;
       settings.PasswordAuthentication = true;
