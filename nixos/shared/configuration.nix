@@ -3,11 +3,9 @@
 {
   # --- IMPORTS DES MODULES ---
   imports = [
-    ./modules/hardware.nix
-    ./modules/desktop.nix
-    ./modules/services.nix
-    ./modules/packages.nix
-    ./modules/env.nix
+    ./shared/desktop.nix
+    ./shared/services.nix
+    ./shared/env.nix
   ];
 
   # --- REGLAGES SYSTEME DE BASE ---
@@ -28,13 +26,6 @@
     LC_PAPER = "fr_FR.UTF-8";
     LC_TELEPHONE = "fr_FR.UTF-8";
     LC_TIME = "fr_FR.UTF-8";
-  };
-
-  # Utilisateur
-  users.users."msimao" = {
-    isNormalUser = true;
-    description = "msimao";
-    extraGroups = [ "networkmanager" "wheel" "bluetooth" "audio"];
   };
 
   system.stateVersion = "26.05"; 

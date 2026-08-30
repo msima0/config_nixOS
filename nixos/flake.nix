@@ -25,45 +25,44 @@
 
   };
 
-  outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, ... }@inputs: {
+  outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, ... }@inputs:
 
-    # nixos
+  let sharedModules = [
+    ./shared/configuration.nix 
+    niri.nixosModules.niri
+
+    home-manager.nixosModules.home-manager {
+        home-manager = {
+          useGlobalPkgs = true;
+          useUserPackages = true;
+          backupFileExtension = ".bak";
+          extraSpecialArgs = { inherit inputs; };
+          sharedModules = [
+            noctalia.homeModules.default
+            ./shared/noctalia.nix
+          ];
+      };
+    }
+
+    ({ config, pkgs, ... }: {
+
+      environment.systemPackages = [
+        zen-browser.packages.${pkgs.system}.default
+      ];
+    })
+  ];
+  in {
     nixosConfigurations =  {
+      # nixos
       nixos = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
-        
         # On passe tes inputs (comme zen-browser)
         specialArgs = { inherit inputs; }; 
-        
-        modules = [
-          ./configuration.nix 
-          ./noctalia.nix
-          
-          niri.nixosModules.niri
-
-          home-manager.nixosModules.home-manager {
-              home-manager = {
-                useGlobalPkgs = true;
-                useUserPackages = true;
-                backupFileExtension = ".bak";
-                extraSpecialArgs = { inherit inputs; };
-                sharedModules = [
-                  noctalia.homeModules.default
-                ];
-              users.msimao = import ./home.nix;
-            };
-          }
-
-          ({ config, pkgs, ... }: {
-
-            environment.systemPackages = [
-              zen-browser.packages.${pkgs.system}.default
-            ];
-          })
+        modules = sharedModules ++ [
+          ./msimao/msimao.nix
         ];
       };
+      # offsec
     };
-
-    # offsec
   };
 }
