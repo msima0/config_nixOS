@@ -11,6 +11,11 @@
         # Reconstruire le système sans mettre à jour les dépôts
         nrb = "sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#nixos";
 
+        # rebuild vm
+        nrb_vm = "sudo nix-rebuild build-vm --flake .#offsec";
+
+        offsec = "sudo ./result/bin/run-offsec-vm";
+
         # Mettre à jour le flake.lock (télécharge les dernières versions)
         nup = "sudo nix flake update --flake ~/config_nixOS/nixos";
 
