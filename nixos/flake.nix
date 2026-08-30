@@ -27,39 +27,43 @@
 
   outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, ... }@inputs: {
 
-    # C'est ça qui permet de rebuild ton système !
-    nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
-      
-      # On passe tes inputs (comme zen-browser) à ton configuration.nix
-      specialArgs = { inherit inputs; }; 
-      
-      modules = [
-        ./configuration.nix 
-        ./noctalia.nix
+    # nixos
+    nixosConfigurations =  {
+      nixos = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
         
-        niri.nixosModules.niri
+        # On passe tes inputs (comme zen-browser)
+        specialArgs = { inherit inputs; }; 
+        
+        modules = [
+          ./configuration.nix 
+          ./noctalia.nix
+          
+          niri.nixosModules.niri
 
-        home-manager.nixosModules.home-manager {
-            home-manager = {
-              useGlobalPkgs = true;
-              useUserPackages = true;
-              backupFileExtension = ".bak";
-              extraSpecialArgs = { inherit inputs; };
-              sharedModules = [
-                noctalia.homeModules.default
-              ];
-            users.msimao = import ./vm.nix;
-          };
-        }
+          home-manager.nixosModules.home-manager {
+              home-manager = {
+                useGlobalPkgs = true;
+                useUserPackages = true;
+                backupFileExtension = ".bak";
+                extraSpecialArgs = { inherit inputs; };
+                sharedModules = [
+                  noctalia.homeModules.default
+                ];
+              users.msimao = import ./home.nix;
+            };
+          }
 
-        ({ config, pkgs, ... }: {
+          ({ config, pkgs, ... }: {
 
-          environment.systemPackages = [
-            zen-browser.packages.${pkgs.system}.default
-          ];
-        })
-      ];
+            environment.systemPackages = [
+              zen-browser.packages.${pkgs.system}.default
+            ];
+          })
+        ];
+      };
     };
+
+    # offsec
   };
 }
