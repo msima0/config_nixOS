@@ -3,9 +3,9 @@
 {
   # --- IMPORTS DES MODULES ---
   imports = [
-    ./shared/desktop.nix
-    ./shared/services.nix
-    ./shared/env.nix
+    ./desktop.nix
+    ./services.nix
+    ./env.nix
   ];
 
   # --- REGLAGES SYSTEME DE BASE ---
