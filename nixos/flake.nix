@@ -58,11 +58,14 @@
         system = "x86_64-linux";
         # On passe tes inputs (comme zen-browser)
         specialArgs = { inherit inputs; }; 
-        modules = sharedModules ++ [
-          ./msimao/msimao.nix
-        ];
+        modules = sharedModules ++ [ ./msimao/msimao.nix ];
       };
       # offsec
+      offsec = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        specialArgs = { inherit inputs; };
+        modules = sharedModules ++ [ ./offsec/offsec.nix ];
+      };
     };
   };
 }

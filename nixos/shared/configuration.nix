@@ -11,7 +11,6 @@
   # --- REGLAGES SYSTEME DE BASE ---
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
-  networking.hostName = "nixos";
   time.timeZone = "Europe/Paris";
 
   # Langues
