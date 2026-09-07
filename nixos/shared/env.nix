@@ -28,6 +28,9 @@
 
         # Voir les différences (ce qui va être ajouté/supprimé)
         ndiff = "sudo nix profile diff-closures /nix/var/nix/profiles/system";
+
+        # ouvrir code pour changer conf
+        conf = "codium ~/config_nixOS";
       };
     };
   };
