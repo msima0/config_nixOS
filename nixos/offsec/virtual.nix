@@ -10,9 +10,9 @@
       qemu.options = [
         "-vga none"
         "-device virtio-vga-gl"
-        "-display gtk,gl=on"
+        "-display gtk,gl=on,grab-on-hover=on"
       ];
-      diskImage = "/home/msimao/vms/offsec.qcow2";
+      # diskImage = "/home/msimao/vms/offsec.qcow2";
 
       forwardPorts = [
         { from = "host"; host.port = 2222; guest.port = 22; }

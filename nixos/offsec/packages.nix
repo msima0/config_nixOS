@@ -19,6 +19,7 @@
     libreoffice
     blanket
     gimp
+    libinput
   ];
 
   # Paquets pour tout le système
