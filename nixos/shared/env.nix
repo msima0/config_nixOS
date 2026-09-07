@@ -12,10 +12,10 @@
         nrb = "sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#nixos";
 
         # rebuild vm
-        nrb_vm = "nixos-rebuild build-vm --flake ~/config_nixOS/nixos#offsec";
+        nrb_vm = "cd ~/config_nixOS && nixos-rebuild build-vm --flake ~/config_nixOS/nixos#offsec";
 
         # run vm
-        offsec = "./result/bin/run-offsec-vm";
+        offsec = "~/config_nixOS/result/bin/run-offsec-vm";
 
         # Mettre à jour le flake.lock (télécharge les dernières versions)
         nup = "sudo nix flake update --flake ~/config_nixOS/nixos";
