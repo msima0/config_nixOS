@@ -19,6 +19,7 @@
     libreoffice
     blanket
     gimp
+    thunderbird
   ];
 
   # Paquets pour tout le système
