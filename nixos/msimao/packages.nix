@@ -20,6 +20,11 @@
     blanket
     gimp
     thunderbird
+
+    # lgtm
+    docker
+    kubectl
+    minikube
   ];
 
   # Paquets pour tout le système

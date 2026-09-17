@@ -9,6 +9,10 @@
 
   networking.hostName = "nixos";
 
+  # networking.hosts = {
+  #   "127.0.0.2" = [ "lgtm.local grafana.lgtm.local ipfs.lgtm.local" ];
+  # };
+
   # Utilisateur
   users.users."msimao" = {
     isNormalUser = true;
