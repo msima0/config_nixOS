@@ -9,9 +9,9 @@
 
   networking.hostName = "nixos";
 
-  # networking.hosts = {
-  #   "127.0.0.2" = [ "lgtm.local grafana.lgtm.local ipfs.lgtm.local" ];
-  # };
+  networking.hosts = {
+    "192.168.50.2" = [ "lgtm.local grafana.lgtm.local ipfs.lgtm.local" ];
+  };
 
   virtualisation.docker.enable = true;
 
