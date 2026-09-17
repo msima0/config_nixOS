@@ -25,6 +25,7 @@
     docker
     kubectl
     minikube
+    gnumake
   ];
 
   # Paquets pour tout le système
