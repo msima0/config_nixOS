@@ -10,6 +10,11 @@
   nixpkgs.config.allowUnfree = true;
   networking.hostName = "offsec";
 
+  fonts.packages = with pkgs; [
+    dejavu_fonts
+    noto-fonts
+  ];
+
   # Utilisateur
   users.users."pwn" = {
     isNormalUser = true;

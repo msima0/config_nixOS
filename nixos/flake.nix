@@ -4,6 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     niri.url = "github:sodiboo/niri-flake";
+    burpsuite.url = "github:yechielw/burpsuite.nix";
 
     home-manager = {
 			url = "github:nix-community/home-manager";
@@ -25,7 +26,7 @@
 
   };
 
-  outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, ... }@inputs:
+  outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, burpsuite, ... }@inputs:
 
   let sharedModules = [
     ./shared/configuration.nix 

@@ -1,4 +1,4 @@
-{ pkgs, config, ... }:
+{ pkgs, config, inputs, ... }:
 
 {
   # Paquets pour l'utilisateur
@@ -47,6 +47,7 @@
 
     # web
     gobuster
+    inputs.burpsuite.packages.${pkgs.system}.burpsuite
     # burpsuite
     sqlmap
     jwt-hack

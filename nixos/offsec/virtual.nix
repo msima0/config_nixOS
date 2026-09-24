@@ -7,6 +7,9 @@
       cores = 4;
       graphics = true;
 
+      diskSize = 40 * 1024;
+      writableStoreUseTmpfs = false;
+
       qemu.options = [
         "-vga none"
         "-device virtio-vga-gl"
