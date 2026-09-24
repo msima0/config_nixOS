@@ -20,6 +20,43 @@
     blanket
     gimp
     libinput
+    openvpn
+
+    # windows
+    bloodhound
+    bloodhound-py
+    bloodhound-ce
+    netexec
+    evil-winrm
+    certipy
+    rusthound-ce
+    mimikatz
+    powerview
+    python314Packages.impacket
+    responder
+    kerbrute
+
+    # password
+    hashcat
+    john
+    rockyou
+
+    # brute forces
+    ffuf
+    seclists
+
+    # web
+    gobuster
+    # burpsuite
+    sqlmap
+    jwt-hack
+
+    # tunnelling
+    chisel
+    ligolo-ng
+
+    # note
+    cherrytree
   ];
 
   # Paquets pour tout le système
