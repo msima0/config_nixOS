@@ -21,6 +21,8 @@
     gimp
     thunderbird
 
+    xwayland-satellite
+
     # lgtm
     docker
     kubectl
