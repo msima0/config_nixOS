@@ -26,6 +26,7 @@
     # lgtm
     docker
     kubectl
+    kubernetes-helm
     minikube
     gnumake
   ];
