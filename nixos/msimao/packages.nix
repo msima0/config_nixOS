@@ -20,6 +20,7 @@
     blanket
     gimp
     thunderbird
+    nmap
 
     xwayland-satellite
 
