@@ -21,6 +21,7 @@
     gimp
     thunderbird
     nmap
+    zellij
 
     xwayland-satellite
 
