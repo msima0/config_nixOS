@@ -32,6 +32,16 @@
         # ouvrir code pour changer conf
         conf = "codium ~/config_nixOS";
       };
+      # init zellij
+      interactiveShellInit = ''
+        if [ -z "$ZELLIJ" ]; then
+          case "$TERM" in
+              xterm-kitty)
+                  exec zellij
+                  ;;
+          esac
+      fi
+    '';
     };
   };
 }
