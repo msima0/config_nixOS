@@ -22,6 +22,7 @@
     thunderbird
     nmap
     zellij
+    unzip
 
     xwayland-satellite
 
