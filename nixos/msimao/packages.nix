@@ -23,6 +23,7 @@
     nmap
     zellij
     unzip
+    python3
 
     xwayland-satellite
 
