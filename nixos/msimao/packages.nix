@@ -4,35 +4,48 @@
   # Paquets pour l'utilisateur
   users.users.msimao.packages = with pkgs; [
     kdePackages.kate
-    git
     vscodium
-    localsend
-    kitty
-    btop
-    swaylock
-    fuzzel
-    fastfetch
-    smartmontools
-    yazi
-    nautilus
-    udisks2
-    libreoffice
-    blanket
-    gimp
-    thunderbird
-    nmap
-    zellij
-    unzip
+
+    # Développement
+    git
     python3
+    gnumake
 
-    xwayland-satellite
-
-    # lgtm
+    # DevOps
     docker
     kubectl
     kubernetes-helm
     minikube
-    gnumake
+
+    # Terminal
+    kitty
+    zellij
+
+    # Outils système
+    btop
+    fastfetch
+    smartmontools
+    udisks2
+    unzip
+
+    # Gestion de fichiers
+    yazi
+    nautilus
+
+    # Réseau
+    nmap
+    localsend
+
+    # Environnement Wayland
+    swaylock
+    fuzzel
+    xwayland-satellite
+
+    # Applications
+    libreoffice
+    thunderbird
+    blanket
+    gimp
   ];
 
   # Paquets pour tout le système
