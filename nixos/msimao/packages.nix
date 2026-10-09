@@ -42,6 +42,7 @@
     xwayland-satellite
 
     # Applications
+    bitwarden-desktop
     libreoffice
     thunderbird
     blanket
