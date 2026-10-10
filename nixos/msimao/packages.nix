@@ -47,6 +47,7 @@
     thunderbird
     blanket
     gimp
+    kdePackages.okular
   ];
 
   # Paquets pour tout le système
