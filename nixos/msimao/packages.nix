@@ -33,6 +33,7 @@
     nautilus
 
     # Réseau
+    iproute2
     nmap
     localsend
 
@@ -48,6 +49,11 @@
     blanket
     gimp
     kdePackages.okular
+
+    # ocr
+    grim
+    slurp
+    tesseract
   ];
 
   # Paquets pour tout le système
