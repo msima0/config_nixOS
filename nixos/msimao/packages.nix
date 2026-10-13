@@ -4,12 +4,13 @@
   # Paquets pour l'utilisateur
   users.users.msimao.packages = with pkgs; [
     kdePackages.kate
-    vscodium
 
     # Développement
+    vscodium
     git
     python3
     gnumake
+    nodejs
 
     # DevOps
     docker
