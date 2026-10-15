@@ -28,6 +28,7 @@
     smartmontools
     udisks2
     unzip
+    jq
 
     # Gestion de fichiers
     yazi
