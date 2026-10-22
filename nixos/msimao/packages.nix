@@ -17,6 +17,7 @@
     kubectl
     kubernetes-helm
     minikube
+    k9s
 
     # Terminal
     kitty
