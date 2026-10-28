@@ -19,6 +19,11 @@
   
   virtualisation.docker.enable = true;
 
+  security.pam.loginLimits = [
+    { domain = "msimao"; type = "hard"; item = "nofile"; value = 1000000; }
+    { domain = "msimao"; type = "soft"; item = "nofile"; value = 1000000; }
+  ];
+
   # Utilisateur
   users.users."msimao" = {
     isNormalUser = true;
