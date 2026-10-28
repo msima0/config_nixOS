@@ -58,7 +58,6 @@
       # nixos
       nixos = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
-        # On passe tes inputs (comme zen-browser)
         specialArgs = { inherit inputs; }; 
         modules = sharedModules ++ [ ./msimao/msimao.nix ];
       };

@@ -1,6 +1,10 @@
 { pkgs, config, inputs, ... }:
 
 {
+  # imports = [
+  #   ./windows.nix
+  # ];
+
   # Paquets pour l'utilisateur
   users.users.pwn.packages = with pkgs; [
     kdePackages.kate
@@ -21,20 +25,7 @@
     gimp
     libinput
     openvpn
-
-    # windows
-    bloodhound
-    bloodhound-py
-    bloodhound-ce
-    netexec
-    evil-winrm
-    certipy
-    rusthound-ce
-    mimikatz
-    powerview
-    python314Packages.impacket
-    responder
-    kerbrute
+    zellij
 
     # password
     hashcat
@@ -47,8 +38,8 @@
 
     # web
     gobuster
-    inputs.burpsuite.packages.${pkgs.system}.burpsuite
-    # burpsuite
+    # inputs.burpsuite.packages.${pkgs.system}.burpsuite
+    burpsuite
     sqlmap
     jwt-hack
 

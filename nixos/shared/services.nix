@@ -26,7 +26,7 @@
   # Disques (puisque tu as demandé pour smartctl tout à l'heure)
   services.smartd = {
     enable = true;
-    # notifications.mail.enable = true; # Décommente si tu as configuré un serveur mail
+    # notifications.mail.enable = true;
   };
 
   services.udisks2.enable = true;
