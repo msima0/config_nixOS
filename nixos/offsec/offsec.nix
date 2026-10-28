@@ -15,6 +15,19 @@
     noto-fonts
   ];
 
+  systemd.services.reaction.serviceConfig = {
+  CapabilityBoundingSet = [
+    "CAP_NET_ADMIN"
+    "CAP_NET_RAW"
+    "CAP_DAC_READ_SEARCH"
+  ];
+  AmbientCapabilities = [
+    "CAP_NET_ADMIN"
+    "CAP_NET_RAW"
+    "CAP_DAC_READ_SEARCH"
+  ];
+};
+
   # Utilisateur
   users.users."pwn" = {
     isNormalUser = true;
