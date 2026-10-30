@@ -4,31 +4,33 @@
   # Réseau
   networking.networkmanager.enable = true;
   programs.nm-applet.enable = true;
-
-  # Son (Pipewire)
-  services.pulseaudio.enable = false;
   security.rtkit.enable = true;
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    alsa.support32Bit = true;
-    pulse.enable = true;
+
+  services = {
+    # Son (Pipewire)
+    pulseaudio.enable = false;
+    pipewire = {
+      enable = true;
+      alsa.enable = true;
+      alsa.support32Bit = true;
+      pulse.enable = true;
+    };
+
+    blueman.enable = true;
+
+    # Batterie
+    upower.enable = true;
+
+    # Impression
+    printing.enable = true;
+
+    # Disques
+    smartd = {
+      enable = true;
+      # notifications.mail.enable = true;
+    };
+
+    udisks2.enable = true;
+    gvfs.enable = true;
   };
-
-  services.blueman.enable = true;
-
-  # Batterie
-  services.upower.enable = true;
-
-  # Impression
-  services.printing.enable = true;
-
-  # Disques (puisque tu as demandé pour smartctl tout à l'heure)
-  services.smartd = {
-    enable = true;
-    # notifications.mail.enable = true;
-  };
-
-  services.udisks2.enable = true;
-  services.gvfs.enable = true;
 }
