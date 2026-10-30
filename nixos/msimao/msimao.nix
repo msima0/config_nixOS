@@ -24,6 +24,8 @@
     { domain = "msimao"; type = "soft"; item = "nofile"; value = 1000000; }
   ];
 
+  programs.zsh.enable = true;
+
   # Utilisateur
   users.users."msimao" = {
     isNormalUser = true;
