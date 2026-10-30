@@ -1,6 +1,9 @@
 { pkgs, ... }:
 {
-	programs.home-manager.enable = true;
+	imports = [
+		../shared/home.nix
+	];
+
 	home = {
 		username = "pwn";
 		homeDirectory = "/home/pwn";
