@@ -28,6 +28,7 @@
 				enable = true;
 				plugins = [
 					"git"
+					"helm"
 				];
 				theme = "robbyrussell";
 			};
