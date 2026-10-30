@@ -12,7 +12,6 @@
 
 	programs = {
 		zsh = {
-
 			shellAliases = {
 				# ouvrir code pour changer conf
 				conf = "codium ~/config_nixOS";
