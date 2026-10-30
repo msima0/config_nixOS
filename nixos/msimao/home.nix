@@ -36,6 +36,9 @@
 
 				# run vm
 				offsec = "~/config_nixOS/result/bin/run-offsec-vm";
+
+				# port ouvert
+				port = "noctalia msg panel-toggle rxtsel/portctl:panel";
 			};
 		};
 	};

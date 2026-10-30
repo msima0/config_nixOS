@@ -22,7 +22,7 @@
     upower.enable = true;
 
     # Impression
-    printing.enable = true;
+    printing.enable = false;
 
     # Disques
     smartd = {
