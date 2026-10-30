@@ -13,6 +13,16 @@
 
 		zsh = {
 			enable = true;
+			autosuggestion.enable = true;
+			autosuggestion.strategy = [
+				"history"
+				"completion"
+				"match_prev_cmd"
+			];
+
+			history.size = 1000;
+			history.ignoreAllDups = true;
+			history.path = "$HOME/.zsh_history";
 
 			oh-my-zsh = {
 				enable = true;
