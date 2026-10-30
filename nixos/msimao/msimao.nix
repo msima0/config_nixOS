@@ -7,17 +7,20 @@
     ./hardware.nix
   ];
 
-  networking.hostName = "nixos";
+  networking = {
+    hostName = "nixos";
 
-  networking.hosts = {
-    "192.168.50.2" = [ "lgtm.local grafana.lgtm.local ipfs.lgtm.local" ];
+    hosts = {
+      "192.168.50.2" = [ "lgtm.local grafana.lgtm.local ipfs.lgtm.local" ];
+    };
   };
+
 
   nixpkgs.config.allowUnfree = true;
   virtualisation.virtualbox.host.enable = true;
+  virtualisation.docker.enable = true;
   users.extraGroups.vboxusers.members = [ "msimao" ];
   
-  virtualisation.docker.enable = true;
 
   security.pam.loginLimits = [
     { domain = "msimao"; type = "hard"; item = "nofile"; value = 1000000; }
