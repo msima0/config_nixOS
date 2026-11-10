@@ -15,6 +15,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    devshell = {
+      url = "github:numtide/devshell";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs = {
@@ -25,7 +30,7 @@
 
   };
 
-  outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, ... }@inputs:
+  outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, devshell, ... }@inputs:
 
   let sharedModules = [
     ./shared/configuration.nix 

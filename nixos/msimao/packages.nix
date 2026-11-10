@@ -24,6 +24,7 @@
     zellij
 
     # Outils système
+    tree
     btop
     fastfetch
     smartmontools
