@@ -60,7 +60,7 @@
     mkHost = name: nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
-      modules = sharedModules ++ [ ./${name}/${name}.nix ];
+      modules = sharedModules ++ [ ./hosts/${name}/${name}.nix ];
     };
   in {
     nixosConfigurations =  {
