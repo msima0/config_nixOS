@@ -18,6 +18,7 @@
     displayManager.noctalia-greeter = {
       enable = true;
       settings = {
+        cursor.size = 24;
         keyboard = {
           layout = "fr,us"; 
           variant = "";
@@ -25,7 +26,6 @@
           numlock = true;
         };
       };
-      cursor.size = 24;
       cursorTheme = {
         package = pkgs.bibata-cursors;
         name = "Bibata-Modern-Ice";
