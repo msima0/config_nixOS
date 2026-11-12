@@ -17,16 +17,16 @@
 				conf = "codium ~/config_nixOS";
 
 				# Reconstruire le système sans mettre à jour les dépôts
-				nrb = "sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#nixos";
+				nrb = "sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#msimao";
 				
 				# Mettre à jour le flake.lock (télécharge les dernières versions)
 				nup = "sudo nix flake update --flake ~/config_nixOS/nixos";
 
 				# Update + Rebuild en une seule commande
-				nupg = "sudo nix flake update --flake ~/config_nixOS/nixos && sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#nixos";
+				nupg = "sudo nix flake update --flake ~/config_nixOS/nixos && sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#msimao";
 
 				# Version rapide pour tester sans appliquer
-				ntest = "sudo nixos-rebuild test --flake ~/config_nixOS/nixos#nixos";
+				ntest = "sudo nixos-rebuild test --flake ~/config_nixOS/nixos#msimao";
 
 				# Voir les différences (ce qui va être ajouté/supprimé)
 				ndiff = "sudo nix profile diff-closures /nix/var/nix/profiles/system";
