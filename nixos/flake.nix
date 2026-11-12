@@ -33,7 +33,7 @@
 
   let 
     sharedModules = [
-      ./shared/configuration.nix 
+      ./modules/system/configuration.nix 
       niri.nixosModules.niri
 
       home-manager.nixosModules.home-manager {
