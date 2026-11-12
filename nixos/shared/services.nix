@@ -7,6 +7,14 @@
   security.rtkit.enable = true;
 
   services = {
+
+    # Activer le serveur graphique X/Wayland
+    xserver.enable = true;
+
+    # Gestionnaire de connexion
+    displayManager.sddm.enable = true;
+    displayManager.defaultSession = "niri";
+
     # Son (Pipewire)
     pulseaudio.enable = false;
     pipewire = {

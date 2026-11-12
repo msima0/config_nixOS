@@ -1,13 +1,6 @@
 { config, pkgs, ... }:
 
 {
-  # Activer le serveur graphique X/Wayland
-  services.xserver.enable = true;
-
-  # Gestionnaire de connexion
-  services.displayManager.sddm.enable = true;
-  services.displayManager.defaultSession = "niri";
-
   # Niri
   programs.niri.enable = true;
   programs.niri.package = pkgs.niri;
