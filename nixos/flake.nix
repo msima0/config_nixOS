@@ -31,45 +31,41 @@
 
   outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, devshell, ... }@inputs:
 
-  let sharedModules = [
-    ./shared/configuration.nix 
-    niri.nixosModules.niri
+  let 
+    sharedModules = [
+      ./shared/configuration.nix 
+      niri.nixosModules.niri
 
-    home-manager.nixosModules.home-manager {
-        home-manager = {
-          useGlobalPkgs = true;
-          useUserPackages = true;
-          backupFileExtension = ".bak";
-          extraSpecialArgs = { inherit inputs; };
-          sharedModules = [
-            noctalia.homeModules.default
-            ./shared/noctalia.nix
-            ./shared/niri.nix
-          ];
-      };
-    }
+      home-manager.nixosModules.home-manager {
+          home-manager = {
+            useGlobalPkgs = true;
+            useUserPackages = true;
+            backupFileExtension = ".bak";
+            extraSpecialArgs = { inherit inputs; };
+            sharedModules = [
+              noctalia.homeModules.default
+              ./shared/noctalia.nix
+              ./shared/niri.nix
+            ];
+        };
+      }
 
-    ({ config, pkgs, ... }: {
+      ({ config, pkgs, ... }: {
 
-      environment.systemPackages = [
-        zen-browser.packages.${pkgs.system}.default
-      ];
-    })
-  ];
+        environment.systemPackages = [
+          zen-browser.packages.${pkgs.system}.default
+        ];
+      })
+    ];
+    mkHost = name: nixpkgs.lib.nixosSystem {
+      system = "x86_64-linux";
+      specialArgs = { inherit inputs; };
+      modules = sharedModules ++ [ ./${name}/${name}.nix ];
+    };
   in {
     nixosConfigurations =  {
-      # nixos
-      nixos = nixpkgs.lib.nixosSystem {
-        system = "x86_64-linux";
-        specialArgs = { inherit inputs; }; 
-        modules = sharedModules ++ [ ./msimao/msimao.nix ];
-      };
-      # offsec
-      offsec = nixpkgs.lib.nixosSystem {
-        system = "x86_64-linux";
-        specialArgs = { inherit inputs; };
-        modules = sharedModules ++ [ ./offsec/offsec.nix ];
-      };
+      msimao = mkHost "msimao";
+      offsec = mkHost "offsec";
     };
   };
 }
