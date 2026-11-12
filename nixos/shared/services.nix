@@ -7,13 +7,29 @@
   security.rtkit.enable = true;
 
   services = {
-
     # Activer le serveur graphique X/Wayland
     xserver.enable = true;
 
     # Gestionnaire de connexion
     displayManager.sddm.enable = true;
     displayManager.defaultSession = "niri";
+
+    # Greeter
+    displayManager.noctalia-greeter = {
+      enable = true;
+      settings = {
+        cursor.size = 24;
+        keyboard = {
+          layout = "fr,us"; 
+          variant = "";
+          options = "grp:win_space_toggle";
+        }
+      };
+      cursorTheme = {
+        package = pkgs.bibata-cursors;
+        name = "Bibata-Modern-Ice";
+      };
+    };
 
     # Son (Pipewire)
     pulseaudio.enable = false;
