@@ -27,7 +27,6 @@
         home-manager.follows = "home-manager";
       };
     };
-
   };
 
   outputs = { self, nixpkgs, zen-browser, niri, noctalia, home-manager, devshell, ... }@inputs:
