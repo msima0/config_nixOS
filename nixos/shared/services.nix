@@ -11,24 +11,23 @@
     xserver.enable = true;
 
     # Gestionnaire de connexion
-    displayManager.sddm.enable = true;
-    displayManager.defaultSession = "niri";
-
-    # Greeter
-    displayManager.noctalia-greeter = {
-      enable = true;
-      settings = {
-        cursor.size = 24;
-        keyboard = {
-          layout = "fr,us"; 
-          variant = "";
-          options = "grp:win_space_toggle";
-          numlock = true;
+    displayManager = {
+      defaultSession = "niri";
+      noctalia-greeter = {
+        enable = true;
+        settings = {
+          cursor.size = 24;
+          keyboard = {
+            layout = "fr,us"; 
+            variant = "";
+            options = "grp:win_space_toggle";
+            numlock = true;
+          };
         };
-      };
-      cursorTheme = {
-        package = pkgs.bibata-cursors;
-        name = "Bibata-Modern-Ice";
+        cursorTheme = {
+          package = pkgs.bibata-cursors;
+          name = "Bibata-Modern-Ice";
+        };
       };
     };
 
