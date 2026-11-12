@@ -23,7 +23,8 @@
           layout = "fr,us"; 
           variant = "";
           options = "grp:win_space_toggle";
-        }
+          numlock = true;
+        };
       };
       cursorTheme = {
         package = pkgs.bibata-cursors;
