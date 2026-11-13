@@ -1,13 +1,15 @@
 [bar.default]
+background_opacity = 0.4999999888241291
 border = "on_secondary"
 border_width = 1.0
 capsule = true
-capsule_fill = "#1A1E33"
 center = [ "screenshot", "nix-monitor", "status", "spacer_2", "clock", "spacer_2", "notifications", "clipboard" ]
 end = [ "widget_2", "privacy", "network", "battery", "bluetooth", "control-center", "session" ]
+margin_edge = 1
 margin_ends = 300
+radius = 80
 start = [ "workspaces", "wallpaper", "media", "summary", "indicator", "group:g1" ]
-widget_spacing = 4
+widget_spacing = 8
 
     [[bar.default.capsule_group]]
     enabled = true
