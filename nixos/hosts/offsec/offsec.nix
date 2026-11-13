@@ -16,17 +16,19 @@
   ];
 
   systemd.services.reaction.serviceConfig = {
-  CapabilityBoundingSet = [
-    "CAP_NET_ADMIN"
-    "CAP_NET_RAW"
-    "CAP_DAC_READ_SEARCH"
-  ];
-  AmbientCapabilities = [
-    "CAP_NET_ADMIN"
-    "CAP_NET_RAW"
-    "CAP_DAC_READ_SEARCH"
-  ];
-};
+    CapabilityBoundingSet = [
+      "CAP_NET_ADMIN"
+      "CAP_NET_RAW"
+      "CAP_DAC_READ_SEARCH"
+    ];
+    AmbientCapabilities = [
+      "CAP_NET_ADMIN"
+      "CAP_NET_RAW"
+      "CAP_DAC_READ_SEARCH"
+    ];
+  };
+
+  programs.zsh.enable = true;
 
   # Utilisateur
   users.users."pwn" = {
