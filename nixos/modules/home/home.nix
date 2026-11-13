@@ -45,7 +45,7 @@
 
 		kitty = {
 			enable = true;
-			settings = builtins.fromTOML (builtins.readFile ./kitty/kitty.toml);
+			extraConfig = builtins.readFile ./kitty/kitty.conf;
 		};
 	};
 }
