@@ -13,7 +13,7 @@
 	programs = {
 		noctalia = {
 			enable = true;
-    	settings = builtins.fromTOML (builtins.readFile ../../modules/home/noctalia/noctalia_config.toml);
+    	settings = builtins.fromTOML (builtins.readFile ../../modules/home/noctalia/noctalia-config.toml);
 		};
 	};
 }
