@@ -1,9 +1,5 @@
 { pkgs, ... }:
 {
-	imports = [
-		../../modules/home/home.nix
-	];
-
 	home = {
 		username = "msimao";
 		homeDirectory = "/home/msimao";

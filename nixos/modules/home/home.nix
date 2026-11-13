@@ -1,5 +1,8 @@
 { pkgs, ... }:
 {
+
+	xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
+
 	programs = {
 		home-manager.enable = true;
 		git.enable = true;
@@ -32,6 +35,12 @@
 				];
 				theme = "robbyrussell";
 			};
+		};
+
+		noctalia = {
+			enable = true;
+			systemd.enable = true;
+			settings = builtins.fromTOML (builtins.readFile ../../modules/home/noctalia/noctalia-config.toml);
 		};
 	};
 }

@@ -44,8 +44,7 @@
             extraSpecialArgs = { inherit inputs; };
             sharedModules = [
               noctalia.homeModules.default
-              ./modules/home/noctalia.nix
-              ./modules/home/niri.nix
+              ./modules/home/home.nix
             ];
         };
       }
