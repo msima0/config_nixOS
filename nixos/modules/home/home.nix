@@ -40,7 +40,12 @@
 		noctalia = {
 			enable = true;
 			systemd.enable = true;
-			settings = builtins.fromTOML (builtins.readFile ../../modules/home/noctalia/noctalia-config.toml);
+			settings = builtins.fromTOML (builtins.readFile ./noctalia/noctalia-config.toml);
+		};
+
+		kitty = {
+			enable = true;
+			settings = builtins.fromTOML (builtins.readFile ./kitty/kitty.toml);
 		};
 	};
 }
