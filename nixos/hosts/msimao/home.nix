@@ -13,6 +13,12 @@
 				conf = "codium ~/config_nixOS";
 
 				# Reconstruire le système sans mettre à jour les dépôts
+				nhs = "nh os switch ~/config_nixOS/nixos -H msimao";
+
+				# rebuild vm
+				nhvm = "cd ~/config_nixOS && nh os build-vm ~/config_nixOS/nixos -H offsec";
+
+				# Reconstruire le système sans mettre à jour les dépôts
 				nrb = "sudo nixos-rebuild switch --flake ~/config_nixOS/nixos#msimao";
 				
 				# Mettre à jour le flake.lock (télécharge les dernières versions)

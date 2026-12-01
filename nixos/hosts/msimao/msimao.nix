@@ -20,14 +20,15 @@
   # virtualisation.virtualbox.host.enable = true;
   virtualisation.docker.enable = true;
   users.extraGroups.vboxusers.members = [ "msimao" ];
-  
 
-  security.pam.loginLimits = [
-    { domain = "msimao"; type = "hard"; item = "nofile"; value = 1000000; }
-    { domain = "msimao"; type = "soft"; item = "nofile"; value = 1000000; }
-  ];
-
-  programs.zsh.enable = true;
+  programs = {
+    zsh.enable = true;
+    nh = {
+      enable = true;
+      clean.enable = true;
+      flake = "/home/msimao/config_nixOS/nixos/";
+    };
+  };
 
   # Utilisateur
   users.users."msimao" = {
