@@ -8,7 +8,9 @@
       graphics = true;
 
       diskSize = 40 * 1024;
+      useNixStoreImage = true;
       writableStoreUseTmpfs = false;
+      writableStore = true;
 
       qemu.options = [
         "-vga none"
