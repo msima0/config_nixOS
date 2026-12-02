@@ -13,6 +13,17 @@
 
   time.timeZone = "Europe/Paris";
 
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+  };
+
+  qt = {
+    enable = true;
+    platformTheme = "gnome";
+    style = "adwaita";
+  };
+
   # Langues
   i18n.defaultLocale = "en_US.UTF-8";
   i18n.extraLocaleSettings = {
