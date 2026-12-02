@@ -26,7 +26,7 @@
     nh = {
       enable = true;
       clean.enable = true;
-      flake = "/home/msimao/config_nixOS/nixos/";
+      flake = "/home/msimao/config_nixOS/";
     };
   };
 
