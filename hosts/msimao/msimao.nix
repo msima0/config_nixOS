@@ -14,7 +14,7 @@
   };
 
   nixpkgs.config.allowUnfree = true;
-  # virtualisation.virtualbox.host.enable = true;
+  virtualisation.virtualbox.host.enable = true;
   virtualisation.docker.enable = true;
   users.extraGroups.vboxusers.members = [ "msimao" ];
 
