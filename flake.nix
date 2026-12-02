@@ -52,14 +52,17 @@
 			({ config, pkgs, ... }: {
 
 				environment.systemPackages = [
-					zen-browser.packages.${pkgs.system}.default
+					zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 				];
 			})
 		];
 		mkHost = name: nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			specialArgs = { inherit inputs; };
-			modules = sharedModules ++ [ ./hosts/${name}/${name}.nix ];
+			modules = sharedModules ++ [ 
+				./hosts/${name}/${name}.nix
+				{ networking.hostName = nixpkgs.lib.mkDefault name; }
+			 ];
 		};
 	in {
 		nixosConfigurations = {

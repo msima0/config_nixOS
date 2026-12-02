@@ -8,13 +8,10 @@
   ];
 
   networking = {
-    hostName = "nixos";
-
     hosts = {
       "192.168.50.2" = [ "lgtm.local grafana.lgtm.local ipfs.lgtm.local" ];
     };
   };
-
 
   nixpkgs.config.allowUnfree = true;
   # virtualisation.virtualbox.host.enable = true;
