@@ -3,8 +3,8 @@
 {
   virtualisation.vmVariant = {
     virtualisation = {
-      memorySize = 8192;
-      cores = 4;
+      memorySize = 10 * 1024;
+      cores = 8;
       graphics = true;
 
       diskSize = 40 * 1024;

@@ -92,7 +92,6 @@
     wfuzz
     dirb
     arjun
-    seclists
 
     # ── Scanners de vulnérabilités ────────────────
     nuclei
@@ -139,7 +138,6 @@
     # ── Cracking de mots de passe ─────────────────
     hashcat
     john
-    rockyou
     hydra
     medusa
     ncrack
@@ -190,7 +188,7 @@
 
   # Paquets pour tout le système
   environment.systemPackages = with pkgs; [
-    # vim
+    seclists
     # wget
   ];
 
