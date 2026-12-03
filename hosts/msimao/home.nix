@@ -18,7 +18,7 @@
 				nhb  = "nh os boot";                # applique au prochain boot
 				nhu = "nh os switch --update";     # update + rebuild
 				ndiff = "nix profile diff-closures --profile /nix/var/nix/profiles/system";
-				nhc  = "nh clean all --keep 3 --keep-since 7d";
+				nhc  = "nh clean all --keep 20 --keep-since 7d";
 
 				# VM offsec
 				nhvm = "nh os build-vm -H offsec -o ~/config_nixOS/result";

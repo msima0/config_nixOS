@@ -22,7 +22,11 @@
     zsh.enable = true;
     nh = {
       enable = true;
-      clean.enable = true;
+      clean = {
+        enable = true;
+        dates = "weekly";
+        extraArgs = "--keep 20 --keep-since 7d";
+      };
       flake = "/home/msimao/config_nixOS/";
     };
   };
