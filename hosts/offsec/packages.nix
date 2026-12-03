@@ -189,6 +189,7 @@
   # Paquets pour tout le système
   environment.systemPackages = with pkgs; [
     seclists
+    rockyou
     # wget
   ];
 
