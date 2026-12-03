@@ -5,6 +5,7 @@
   imports = [
     ./packages.nix
     ./virtual.nix
+    ./environment.nix
   ];
 
   nixpkgs.config.allowUnfree = true;
