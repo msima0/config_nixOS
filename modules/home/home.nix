@@ -23,9 +23,13 @@
 				"match_prev_cmd"
 			];
 
-			history.size = 1000;
-			history.ignoreAllDups = true;
-			history.path = "$HOME/.zsh_history";
+			history = {
+				size = 10000;
+				save = 10000;
+				path = "$HOME/.zsh_history";
+				ignoreAllDups = true;
+				extended = false;    # garde un format simple
+			};
 
 			oh-my-zsh = {
 				enable = true;
