@@ -184,6 +184,11 @@
     grim
     slurp
     wl-clipboard
+
+    # ── privacy ───────────────────────────────────
+    tor
+    torsocks
+    nyx
   ];
 
   # Paquets pour tout le système

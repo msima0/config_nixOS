@@ -40,6 +40,7 @@
     iproute2
     nmap
     localsend
+    tor-browser
 
     # Environnement Wayland
     swaylock
