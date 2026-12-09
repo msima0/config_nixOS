@@ -163,12 +163,12 @@
     kerbrute
 
     # ── Reverse / pwn ─────────────────────────────
-    ghidra
-    radare2
-    cutter
-    gdb
-    ltrace
-    strace
+    # ghidra
+    # radare2
+    # cutter
+    # gdb
+    # ltrace
+    # strace
 
     # ── Forensics / stéganographie ────────────────
     binwalk
