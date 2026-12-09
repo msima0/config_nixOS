@@ -11,6 +11,7 @@
     python3
     gnumake
     nodejs
+    virt-viewer
 
     # DevOps
     docker

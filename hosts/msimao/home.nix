@@ -22,7 +22,7 @@
 
 				# VM offsec
 				nhvm = "nh os build-vm -H offsec -o ~/config_nixOS/result";
-				offsec = "NIX_DISK_IMAGE=$HOME/vms/offsec.qcow2 ~/config_nixOS/result/bin/run-offsec-vm";
+				offsec = "virt-manager --connect qemu:///system --show-domain-console nixoff";
 				offsec-reset = "rm -f $HOME/vms/offsec.qcow2";
 
 				# port ouvert
