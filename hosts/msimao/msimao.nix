@@ -5,6 +5,7 @@
   imports = [
     ./packages.nix
     ./hardware.nix
+    ./libvirt.nix
   ];
 
   networking = {
@@ -35,7 +36,7 @@
   users.users."msimao" = {
     isNormalUser = true;
     description = "msimao";
-    extraGroups = [ "networkmanager" "wheel" "bluetooth" "audio" "docker" "vboxusers"];
+    extraGroups = [ "networkmanager" "wheel" "bluetooth" "audio" "docker" "vboxusers" "libvirtd"];
   };
 
   home-manager.users.msimao = import ./home.nix;
