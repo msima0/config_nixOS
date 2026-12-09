@@ -5,7 +5,14 @@
 
 	programs = {
 		home-manager.enable = true;
-		git.enable = true;
+		git = {
+			enable = true;
+			settings = {
+				user.name = "msima0";
+				user.email = "128370316+msima0@users.noreply.github.com";
+				init.defaultBranch = "main";
+			};
+		};
 
 		zellij = {
 				enable = true;
