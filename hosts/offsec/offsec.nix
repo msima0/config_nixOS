@@ -13,8 +13,8 @@
   nixpkgs.config.allowUnfree = true;
 
   # --- Boot (VM UEFI) ---
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.grub.enable = true;
+  boot.loader.grub.device = "/dev/vda";
 
   # --- Invité QEMU/SPICE ---
   services.qemuGuest.enable = true;
