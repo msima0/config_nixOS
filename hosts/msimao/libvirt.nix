@@ -12,6 +12,5 @@
   };
   virtualisation.spiceUSBRedirection.enable = true;
 
-  users.users.msimao.extraGroups = [ "libvirtd" ];
   environment.sessionVariables.LIBVIRT_DEFAULT_URI = "qemu:///system";
 }

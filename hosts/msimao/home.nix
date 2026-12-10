@@ -21,9 +21,7 @@
 				nhc  = "nh clean all --keep 20 --keep-since 7d";
 
 				# VM offsec
-				nhvm = "nh os build-vm -H offsec -o ~/config_nixOS/result";
 				offsec = "virt-manager --connect qemu:///system --show-domain-console nixoff";
-				offsec-reset = "rm -f $HOME/vms/offsec.qcow2";
 
 				# port ouvert
 				port = "noctalia msg panel-toggle rxtsel/portctl:panel";
