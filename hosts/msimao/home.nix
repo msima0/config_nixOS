@@ -29,5 +29,6 @@
 				port = "noctalia msg panel-toggle rxtsel/portctl:panel";
 			};
 		};
+		nh.flake = "/home/msimao/config_nixOS";
 	};
 }

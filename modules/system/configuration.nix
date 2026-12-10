@@ -1,4 +1,4 @@
-{ config, pkgs, self, inputs, ... }:
+{ config, pkgs, self, inputs, lib, ... }:
 
 {
   # --- IMPORTS DES MODULES ---
@@ -22,6 +22,18 @@
     enable = true;
     platformTheme = "gnome";
     style = "adwaita";
+  };
+
+  programs = {
+    zsh.enable = true;
+    nh = {
+      enable = true;
+      clean = {
+        enable = true;
+        dates = "weekly";
+        extraArgs = "--keep 20 --keep-since 7d";
+      };
+    };
   };
 
   # Langues

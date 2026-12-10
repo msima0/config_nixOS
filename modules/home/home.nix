@@ -35,7 +35,7 @@
 				save = 10000;
 				path = "$HOME/.zsh_history";
 				ignoreAllDups = true;
-				extended = false;    # garde un format simple
+				extended = false;
 			};
 
 			oh-my-zsh = {
