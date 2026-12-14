@@ -46,6 +46,21 @@
 				];
 				theme = "robbyrussell";
 			};
+
+			shellAliases = {
+				# édition de la config
+				conf = "codium ~/config_nixOS";
+
+				nhs  = "nh os switch ~/config_nixOS";					# rebuild + switch
+				nht  = "nh os test ~/config_nixOS";						# applique sans entrée de boot
+				nhb  = "nh os boot ~/config_nixOS";						# applique au prochain boot
+				nhu = "nh os switch --update ~/config_nixOS";	# update + rebuild
+				ndiff = "nix profile diff-closures --profile /nix/var/nix/profiles/system";
+				nhc  = "nh clean all --keep 20 --keep-since 7d";
+
+				# port ouvert
+				port = "noctalia msg panel-toggle rxtsel/portctl:panel";
+			};
 		};
 
 		noctalia = {

@@ -25,6 +25,5 @@
         };
       };
     };
-    nh.flake = "/home/pwn/config_nixOS";
   };
 }
