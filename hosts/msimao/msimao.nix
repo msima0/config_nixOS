@@ -26,5 +26,7 @@
     extraGroups = [ "networkmanager" "wheel" "bluetooth" "audio" "docker" "vboxusers" "libvirtd"];
   };
 
+  services.smartd.enable = true;
+  
   home-manager.users.msimao = import ./home.nix;
 }

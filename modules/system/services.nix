@@ -48,12 +48,6 @@
     # Impression
     printing.enable = false;
 
-    # Disques
-    smartd = {
-      enable = true;
-      # notifications.mail.enable = true;
-    };
-
     udisks2.enable = true;
     gvfs.enable = true;
   };
