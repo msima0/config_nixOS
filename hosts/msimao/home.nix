@@ -15,5 +15,11 @@
 				offsec = "virt-manager --connect qemu:///system --show-domain-console nixoff";
 			};
 		};
+
+		noctalia = {
+			enable = true;
+			systemd.enable = true;
+			settings = builtins.fromTOML (builtins.readFile ./noctalia/noctalia-config.toml);
+		};
 	};
 }
