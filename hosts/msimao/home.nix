@@ -12,7 +12,7 @@
 				# start qemu
 				qemu-start = "virsh -c qemu:///system net-start default";
 				# VM offsec
-				offsec = "virt-manager --connect qemu:///system --show-domain-console nixoff";
+				offsec = "virsh -c qemu:///system net-start default && virt-manager --connect qemu:///system --show-domain-console nixoff";
 			};
 		};
 
