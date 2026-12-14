@@ -63,12 +63,6 @@
 			};
 		};
 
-		noctalia = {
-			enable = true;
-			systemd.enable = true;
-			settings = builtins.fromTOML (builtins.readFile ./noctalia/noctalia-config.toml);
-		};
-
 		kitty = {
 			enable = true;
 			extraConfig = builtins.readFile ./kitty/kitty.conf;
