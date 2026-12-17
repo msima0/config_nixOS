@@ -68,6 +68,7 @@
 		nixosConfigurations = {
 			msimao = mkHost "msimao";
 			offsec = mkHost "offsec";
+			renix = mkHost "renix";
 		};
 	};
 }
