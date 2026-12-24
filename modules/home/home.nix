@@ -1,8 +1,6 @@
 { pkgs, ... }:
 {
 
-	xdg.configFile."niri/config.kdl".source = ./niri/config.kdl;
-
 	programs = {
 		home-manager.enable = true;
 		git = {
@@ -57,9 +55,6 @@
 				nhu = "nh os switch --update ~/config_nixOS";	# update + rebuild
 				ndiff = "nix profile diff-closures --profile /nix/var/nix/profiles/system";
 				nhc  = "nh clean all --keep 20 --keep-since 7d";
-
-				# port ouvert
-				port = "noctalia msg panel-toggle rxtsel/portctl:panel";
 			};
 		};
 
