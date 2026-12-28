@@ -11,6 +11,8 @@
 			shellAliases = {
 				# start qemu
 				qemu-start = "virsh -c qemu:///system net-start default";
+				# start isolate
+				isolate ="virsh net-start isolated";
 				# VM offsec
 				offsec = "virt-manager --connect qemu:///system --show-domain-console nixoff";
 				# VM renix
