@@ -60,6 +60,15 @@
     grim
     slurp
     tesseract
+
+    # ── Reverse / pwn ─────────────────────────────
+    ghidra
+    radare2
+    cutter
+    gdb
+    gef
+    ltrace
+    strace
   ];
 
   # Paquets pour tout le système
