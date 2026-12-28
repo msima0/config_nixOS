@@ -67,6 +67,8 @@
     cutter
     gdb
     gef
+    file
+    binutils
     ltrace
     strace
   ];
