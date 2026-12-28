@@ -2,9 +2,9 @@
 
 let
   hosts = {
-    msimao = [ "niri" "noctalia" "zen" ];
-    offsec = [ "niri" "noctalia" "zen-pentest" ];
-    renix  = [ "niri" "noctalia" "zen-pentest" ];
+    msimao = [ "niri" "noctalia" "zen" "perso" "bureau" ];
+    offsec = [ "niri" "noctalia" "zen-pentest" "bureau" "pentest"];
+    renix  = [ "niri" "noctalia" "zen-pentest" "bureau" "reverse"];
   };
 
   mkHost = name: features: inputs.nixpkgs.lib.nixosSystem {

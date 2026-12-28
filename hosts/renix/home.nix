@@ -4,10 +4,6 @@
 		username = "msimao";
 		homeDirectory = "/home/msimao";
         stateVersion = "24.11";
-
-    file.".gdbinit".text = ''
-      source ${pkgs.gef}/share/gef/gef.py
-    '';
 	};
 
   programs = {    

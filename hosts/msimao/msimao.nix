@@ -3,7 +3,6 @@
 {
   # --- IMPORTS DES MODULES ---
   imports = [
-    ./packages.nix
     ./hardware.nix
     ./libvirt.nix
   ];

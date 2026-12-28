@@ -3,7 +3,7 @@
 {
   flake.nixosModules.noctalia = { config, ... }:
     let
-      toml = ../../hosts + "/${config.networking.hostName}/noctalia/noctalia-config.toml";
+      toml = ../../../hosts + "/${config.networking.hostName}/noctalia/noctalia-config.toml";
     in
     {
       home-manager.sharedModules = [

@@ -42,7 +42,7 @@
         ./parts/hosts.nix
       ]
 			
-      ++ map (file: ./parts/features/${file})
-        (builtins.attrNames (builtins.readDir ./parts/features));
+      ++ builtins.filter (inputs.nixpkgs.lib.hasSuffix ".nix")
+      (inputs.nixpkgs.lib.filesystem.listFilesRecursive ./parts/features);
     };
 }

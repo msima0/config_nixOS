@@ -3,7 +3,6 @@
 {
   # --- IMPORTS DES MODULES ---
   imports = [
-    ./packages.nix
     ./environment.nix
     (modulesPath + "/profiles/qemu-guest.nix")
     ./hardware-configuration.nix
