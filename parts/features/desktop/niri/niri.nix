@@ -18,7 +18,7 @@
     home-manager.sharedModules = [
       {
         xdg.configFile."niri/config.kdl".source =
-          ../../../modules/home/niri/config.kdl;
+          ./modules/home/niri/config.kdl;
       }
     ];
   };
