@@ -6,6 +6,7 @@
 			radare2
 			cutter
 			gdb
+      gcc
 			gef
 			file
 			binutils
