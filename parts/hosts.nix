@@ -2,7 +2,7 @@
 
 let
   hosts = {
-    msimao = [ "niri" "noctalia" "zen" "perso" "bureau" ];
+    msimao = [ "niri" "noctalia" "zen" "perso" "bureau" "reverse"];
     offsec = [ "niri" "noctalia" "zen-pentest" "bureau" "pentest"];
     renix  = [ "niri" "noctalia" "zen-pentest" "bureau" "reverse"];
   };
