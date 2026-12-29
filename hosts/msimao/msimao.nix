@@ -25,6 +25,13 @@
     extraGroups = [ "networkmanager" "wheel" "bluetooth" "audio" "docker" "vboxusers" "libvirtd"];
   };
 
+  # tmp
+    programs.nix-ld.enable = true;
+    programs.nix-ld.libraries = with pkgs; [
+      zlib
+      stdenv.cc.cc.lib
+  ];
+
   services.smartd.enable = true;
   
   home-manager.users.msimao = import ./home.nix;
